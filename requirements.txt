@@ -1,0 +1,7 @@
+playwright>=1.48.0
+pytest>=8.0.0
+pytest-playwright>=0.4.0
+pytest-xdist>=3.5.0        # 并行测试
+pytest-html>=4.0.0         # HTML报告
+allure-pytest>=2.13.0      # Allure报告
+python-dotenv>=1.0.0       # 环境变量
